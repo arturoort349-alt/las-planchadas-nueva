@@ -1,0 +1,19 @@
+# Tortería Las Planchadas
+
+> Tortería en San Pedro Cholula, Puebla, México. Tortas planchadas al momento con frijoles, aguacate y quesillo incluidos; gringas, combos, papas locas, flan y bebidas. Pedidos por WhatsApp (+52 221 156 4065), Rappi, Uber Eats y Didi Food.
+
+Horario: Lunes a sábado de 8:00 am a 5:15 pm. Domingo cerrado.
+Dirección: Calle 4 Nte 807, Barrio de San Miguel Tianguisnahuitl, 72760 San Pedro Cholula, Puebla, México
+
+## Páginas
+- [Inicio y menú completo](https://lasplanchadas.com/): menú con precios, combos, salsas, ubicación y pedidos
+- [Menú en Markdown](https://lasplanchadas.com/index.md): versión en texto de la página de inicio
+- [Nosotros](https://lasplanchadas.com/nosotros.html): quiénes somos
+- [Contacto](https://lasplanchadas.com/contacto.html): WhatsApp, Instagram, dirección y horario
+- [Términos y privacidad](https://lasplanchadas.com/terminos.html)
+
+## Pedidos y perfiles
+- [WhatsApp](https://wa.me/522211564065): pedidos a domicilio en el centro de San Pedro Cholula
+- [Rappi](https://www.rappi.com.mx/restaurantes/1930452883-torteria-las-planchadas)
+- [Instagram](https://www.instagram.com/lplanchadas/)
+- [Google Maps](https://www.google.com/maps/search/?api=1&query=Torter%C3%ADa+Las+Planchadas+Calle+4+Nte+807+San+Pedro+Cholula)
